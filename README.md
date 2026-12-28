@@ -2,7 +2,7 @@
 
 End-to-end analysis of the Brazilian Olist e-commerce dataset (9 CSV files) using Python, MySQL and Power BI.
 
-![Dashboard](images/dashboard.png)
+<img width="1336" height="746" alt="Screenshot 2026-12-28 220857" src="https://github.com/user-attachments/assets/9dac6991-4bf4-4276-bd15-489a23e18e3d" />
 
 ## Objective
 Understand sales performance, seller distribution, delivery performance and how late delivery relates to customer review scores.
