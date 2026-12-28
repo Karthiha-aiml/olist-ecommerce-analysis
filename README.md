@@ -44,12 +44,5 @@ Understand sales performance, seller distribution, delivery performance and how 
 - The review comparison shows an association, not proof of cause.
 - Sales values are item prices, not profit.
 
-## Project Structure
-```
-data/      raw and cleaned datasets
-python/    cleaning, analysis and loading scripts
-sql/       table creation and analysis queries
-powerbi/   olist_dashboard.pbix
-reports/   summary CSV files
-images/    charts and dashboard screenshot
+
 ```
